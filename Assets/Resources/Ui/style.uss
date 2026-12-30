@@ -1,0 +1,56 @@
+/* The inks: warm #d4843f, light #ebe6da, dark #1e2630. Sizes are for a screen 1080 high. */
+.root { -unity-font-definition: resource('Fonts/Regular'); color: #ebe6da; position: absolute; left: 0; top: 0; right: 0; bottom: 0; overflow: hidden; }
+Label { margin: 0; padding: 0; white-space: normal; }
+
+.fade { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+.dot { position: absolute; left: 50%; top: 50%; width: 10px; height: 10px; margin-left: -5px; margin-top: -5px; border-radius: 5px; background-color: #ebe6da; border-width: 2px; border-color: #1e2630; }
+
+/* Speech cards: a slip of paper with a coloured edge. */
+.card { position: absolute; max-width: 1000px; padding: 12px 24px 14px 24px; background-color: #ebe6da; color: #1e2630; border-right-width: 4px; border-top-width: 3px; border-color: #d4843f; }
+.card.her { background-color: #1e2630; color: #ebe6da; border-right-width: 0; border-top-width: 0; border-left-width: 4px; border-bottom-width: 3px; }
+.card.note { -unity-font-definition: resource('Fonts/Italic'); border-right-width: 2px; border-top-width: 0; border-bottom-width: 2px; border-color: #8f9292; }
+.card.narration { background-color: rgba(0, 0, 0, 0); color: #ebe6da; border-width: 0; -unity-text-align: middle-center; }
+
+.hint { position: absolute; bottom: 48px; align-self: center; flex-direction: row; align-items: center; background-color: rgba(30, 38, 48, 0.82); padding: 7px 14px; font-size: 23px; }
+.hint > Label { margin: 0 5px; white-space: nowrap; }
+.hint > .kbd { border-width: 2px; border-color: #ebe6da; padding: 0 9px; margin: 0 3px; }
+
+.choices { position: absolute; bottom: 97px; align-self: center; flex-direction: row; }
+.choices Button { margin: 0 14px; padding: 16px 34px; font-size: 28px; color: #ebe6da; background-color: #1e2630; border-width: 2px; border-color: #ebe6da; border-radius: 0; }
+.choices Button.on { color: #1e2630; background-color: #ebe6da; }
+
+/* Menus */
+.screen { position: absolute; left: 0; top: 0; right: 0; bottom: 0; align-items: center; justify-content: center; background-color: rgba(30, 38, 48, 0.55); padding: 40px; }
+.screen > Label { margin: 9px 0; -unity-text-align: middle-center; max-width: 860px; font-size: 24px; }
+.screen.title { background-color: rgba(30, 38, 48, 0.25); }
+.screen.between { background-color: rgba(16, 21, 27, 0.92); }
+.screen.credits { background-color: rgba(16, 21, 27, 0.94); }
+.screen > .h1 { font-size: 104px; text-shadow: 4px -3px 0 #d4843f; letter-spacing: 4px; margin: 0; }
+.screen > .h2 { font-size: 44px; }
+.screen > .sub { opacity: 0.85; }
+.screen > .small { font-size: 20px; opacity: 0.85; }
+.screen > .num { letter-spacing: 5px; opacity: 0.8; }
+.screen Button { font-size: 25px; min-width: 300px; padding: 12px 28px; margin: 9px; color: #1e2630; background-color: #ebe6da; border-width: 2px; border-color: #ebe6da; border-radius: 0; }
+.screen Button.quiet { color: #ebe6da; background-color: rgba(30, 38, 48, 0.45); border-color: rgba(0, 0, 0, 0); }
+.screen Button:hover { border-color: #d4843f; }
+.screen Button:focus { border-color: #d4843f; }
+
+.settings { margin: 12px 0; width: 340px; }
+.settings Toggle { margin: 5px 0; font-size: 21px; }
+.settings Toggle Label { color: #ebe6da; margin-left: 8px; }
+.settings Toggle:focus Label { color: #d4843f; }
+.settings Button.size { min-width: 0; margin: 5px 0; padding: 6px 12px; font-size: 21px; color: #ebe6da; background-color: rgba(30, 38, 48, 0.6); border-color: #ebe6da; }
+.settings Slider { margin: 5px 0; font-size: 21px; }
+.settings Slider Label { color: #ebe6da; min-width: 90px; }
+
+/* The paper, up close. */
+.paper { position: absolute; width: 591px; height: 799px; left: 50%; top: 46%; margin-left: -295px; margin-top: -400px; rotate: -0.6deg; }
+.paper-warm { position: absolute; left: 10px; top: -6px; right: 0; height: 799px; background-color: #d4843f; }
+.paper-light { position: absolute; left: 0; top: 0; right: 10px; bottom: 6px; background-color: #ebe6da; }
+.paper-dark { position: absolute; left: 0; top: 0; right: 0; bottom: 0; padding: 50px 56px; color: #1e2630; }
+.paper-ink { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+.paper-heading { font-size: 32px; -unity-font-definition: resource('Fonts/Bold'); margin-bottom: 22px; }
+.paper-line { font-size: 24px; margin-bottom: 18px; }
+.paper-line.hand { -unity-font-definition: resource('Fonts/Italic'); }
+.paper-line.list { font-size: 26.5px; }
+.paper-small { font-size: 17.5px; }

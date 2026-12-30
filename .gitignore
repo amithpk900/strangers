@@ -1,0 +1,14 @@
+Build/
+Library/
+Temp/
+Logs/
+obj/
+UserSettings/
+shots/
+.vscode/
+docs/codex*
+docs/plan-question.md
+*.log
+*.out
+*.csproj
+*.sln*
